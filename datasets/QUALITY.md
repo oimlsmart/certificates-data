@@ -1,7 +1,7 @@
 # The quality report
-# generated: 2026-12-07T03:34:08Z
+# generated: 2026-12-14T03:39:36Z
 
-Corpus: 6616 register rows · 5166 structured records · 6615 fused rows (1 register-defective rows quarantined).
+Corpus: 6617 register rows · 5166 structured records · 6616 fused rows (1 register-defective rows quarantined).
 
 Reconciliation: 3789 reconciled · 231 variant · 1146 conflict (adjudicated with committed evidence; 2 verdicts unparseable and flagged).
 
